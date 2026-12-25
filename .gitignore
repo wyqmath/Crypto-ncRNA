@@ -1,0 +1,10 @@
+
+/results/bin
+/results
+**/results*.json
+**/exp*_results.json
+__pycache__/
+*.py[cod]
+timing_measure/figure1_redraft.png
+timing_measure/figs/
+benchmarks/algorithm/*_encrypted_*.txt
